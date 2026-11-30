@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-29T10:28:16.774Z",
+  "generatedAt": "2026-11-30T11:40:39.576Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -8,6 +8,22 @@
     "rankingSource": "top-sellers"
   },
   "topGames": [
+    {
+      "appId": 2272360,
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796032850",
+      "genres": [
+        "액션",
+        "전략"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 6093000,
+        "discountPercent": 10
+      },
+      "topSellerRank": 1,
+      "rank": 1
+    },
     {
       "appId": 1091500,
       "name": "Cyberpunk 2077",
@@ -19,22 +35,6 @@
         "currency": "KRW",
         "final": 1980000,
         "discountPercent": 70
-      },
-      "topSellerRank": 1,
-      "rank": 1
-    },
-    {
-      "appId": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1795709250",
-      "genres": [
-        "액션",
-        "전략"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 6093000,
-        "discountPercent": 10
       },
       "topSellerRank": 2,
       "rank": 2
@@ -82,7 +82,7 @@
         "final": 1825000,
         "discountPercent": 75
       },
-      "topSellerRank": 5,
+      "topSellerRank": 6,
       "rank": 5
     },
     {
@@ -95,7 +95,7 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 6,
+      "topSellerRank": 7,
       "rank": 6
     },
     {
@@ -110,20 +110,17 @@
         "final": 6800000,
         "discountPercent": 15
       },
-      "topSellerRank": 7,
+      "topSellerRank": 8,
       "rank": 7
     },
     {
-      "appId": 4262460,
-      "name": "ROB RUN",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+      "appId": 230410,
+      "name": "Warframe",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/1a3e7c2a05ce4e5cad5ac4c7e858cf5b0934704e/header.jpg?t=1794847104",
       "genres": [
         "액션",
-        "대규모 멀티플레이어",
         "RPG",
-        "시뮬레이션",
-        "무료 플레이",
-        "앞서 해보기"
+        "무료 플레이"
       ],
       "price": null,
       "topSellerRank": 10,
