@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-01T19:23:13.171Z",
+  "generatedAt": "2026-12-03T00:33:48.411Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -25,18 +25,6 @@
       "rank": 1
     },
     {
-      "appId": 359550,
-      "name": "톰 클랜시의 레인보우식스 시즈",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796137067",
-      "genres": [
-        "액션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 2,
-      "rank": 2
-    },
-    {
       "appId": 4262460,
       "name": "ROB RUN",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
@@ -49,8 +37,82 @@
         "앞서 해보기"
       ],
       "price": null,
+      "topSellerRank": 2,
+      "rank": 2
+    },
+    {
+      "appId": 4162040,
+      "name": "젠레스 존 제로",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4162040/71676416b197265c7ab08f74804a0e1623283acc/header_alt_assets_3_koreana.jpg?t=1796162924",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG",
+        "무료 플레이"
+      ],
+      "price": null,
       "topSellerRank": 3,
       "rank": 3
+    },
+    {
+      "appId": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796137067",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 4,
+      "rank": 4
+    },
+    {
+      "appId": 602960,
+      "name": "Barotrauma",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/602960/0ca63d888fb17c76fdff740d4baa64744d51463b/header_alt_assets_23.jpg?t=1796221614",
+      "genres": [
+        "액션",
+        "인디",
+        "시뮬레이션",
+        "전략"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 1825000,
+        "discountPercent": 50
+      },
+      "topSellerRank": 6,
+      "rank": 5
+    },
+    {
+      "appId": 730,
+      "name": "Counter-Strike 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 8,
+      "rank": 6
+    },
+    {
+      "appId": 552990,
+      "name": "World of Warships",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/552990/ff9ff26d35b84845cf97e2d1a8b6d3f7353811e0/header.jpg?t=1796222967",
+      "genres": [
+        "액션",
+        "캐주얼",
+        "대규모 멀티플레이어",
+        "RPG",
+        "시뮬레이션",
+        "스포츠",
+        "전략",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 9,
+      "rank": 7
     },
     {
       "appId": 1091500,
@@ -64,82 +126,8 @@
         "final": 1980000,
         "discountPercent": 70
       },
-      "topSellerRank": 4,
-      "rank": 4
-    },
-    {
-      "appId": 730,
-      "name": "Counter-Strike 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
-      "genres": [
-        "액션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 5,
-      "rank": 5
-    },
-    {
-      "appId": 2767030,
-      "name": "마블 라이벌즈",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/7478b178af13d5ca22214631366b08e867f7f9b0/header_alt_assets_11.jpg?t=1796112012",
-      "genres": [
-        "액션",
-        "어드벤처",
-        "캐주얼",
-        "대규모 멀티플레이어",
-        "레이싱",
-        "RPG",
-        "전략",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 6,
-      "rank": 6
-    },
-    {
-      "appId": 1174180,
-      "name": "Red Dead Redemption 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 1825000,
-        "discountPercent": 75
-      },
-      "topSellerRank": 7,
-      "rank": 7
-    },
-    {
-      "appId": 4435490,
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/1b43b29d30d31ec134f876d30ed1a13706875a25/header_koreana.jpg?t=1794873974",
-      "genres": [
-        "액션"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 8000000,
-        "discountPercent": 0
-      },
-      "topSellerRank": 8,
+      "topSellerRank": 10,
       "rank": 8
-    },
-    {
-      "appId": 1172470,
-      "name": "Apex 레전드™",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
-      "genres": [
-        "액션",
-        "어드벤처",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 9,
-      "rank": 9
     }
   ],
   "topGamesLoadFailed": false,
