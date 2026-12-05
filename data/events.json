@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-04T03:14:29.985Z",
+  "generatedAt": "2026-12-05T10:46:18.512Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -11,7 +11,7 @@
     {
       "appId": 2272360,
       "name": "Warhammer 40,000: Dawn of War IV",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796317720",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796418993",
       "genres": [
         "액션",
         "전략"
@@ -23,23 +23,6 @@
       },
       "topSellerRank": 1,
       "rank": 1
-    },
-    {
-      "appId": 1752080,
-      "name": "HUNGER",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-      "genres": [
-        "액션",
-        "RPG",
-        "앞서 해보기"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 3582000,
-        "discountPercent": 10
-      },
-      "topSellerRank": 2,
-      "rank": 2
     },
     {
       "appId": 2767030,
@@ -56,8 +39,8 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 3,
-      "rank": 3
+      "topSellerRank": 2,
+      "rank": 2
     },
     {
       "appId": 4262460,
@@ -72,20 +55,8 @@
         "앞서 해보기"
       ],
       "price": null,
-      "topSellerRank": 4,
-      "rank": 4
-    },
-    {
-      "appId": 359550,
-      "name": "톰 클랜시의 레인보우식스 시즈",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343",
-      "genres": [
-        "액션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 5,
-      "rank": 5
+      "topSellerRank": 3,
+      "rank": 3
     },
     {
       "appId": 730,
@@ -96,44 +67,96 @@
         "무료 플레이"
       ],
       "price": null,
+      "topSellerRank": 4,
+      "rank": 4
+    },
+    {
+      "appId": 5275590,
+      "name": "Dirt Town",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+      "genres": [
+        "인디",
+        "시뮬레이션",
+        "앞서 해보기"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 2240000,
+        "discountPercent": 20
+      },
+      "topSellerRank": 5,
+      "rank": 5
+    },
+    {
+      "appId": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
       "topSellerRank": 6,
       "rank": 6
     },
     {
-      "appId": 252490,
-      "name": "Rust",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "appId": 1407200,
+      "name": "World of Tanks",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796387011",
       "genres": [
         "액션",
-        "어드벤처",
-        "인디",
         "대규모 멀티플레이어",
-        "RPG"
+        "시뮬레이션",
+        "무료 플레이"
       ],
-      "price": {
-        "currency": "KRW",
-        "final": 4200000,
-        "discountPercent": 0
-      },
+      "price": null,
       "topSellerRank": 7,
       "rank": 7
     },
     {
-      "appId": 1144200,
-      "name": "Ready or Not",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1144200/2b44644b033a996a9efb95051bb01809215d0d23/header.jpg?t=1796328284",
+      "appId": 1752080,
+      "name": "HUNGER",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
       "genres": [
         "액션",
-        "어드벤처",
-        "인디"
+        "RPG",
+        "앞서 해보기"
       ],
       "price": {
         "currency": "KRW",
-        "final": 5300000,
-        "discountPercent": 0
+        "final": 3582000,
+        "discountPercent": 10
       },
       "topSellerRank": 8,
       "rank": 8
+    },
+    {
+      "appId": 1091500,
+      "name": "Cyberpunk 2077",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ca6de5bbca893ccc5e8715b1068f6443d0918ea4/header_alt_assets_9_koreana.jpg?t=1794474878",
+      "genres": [
+        "RPG"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 1980000,
+        "discountPercent": 70
+      },
+      "topSellerRank": 9,
+      "rank": 9
+    },
+    {
+      "appId": 1172470,
+      "name": "Apex 레전드™",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 10,
+      "rank": 10
     }
   ],
   "topGamesLoadFailed": false,
