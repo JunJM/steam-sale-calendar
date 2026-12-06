@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T10:46:18.512Z",
+  "generatedAt": "2026-12-06T10:26:24.829Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -25,6 +25,22 @@
       "rank": 1
     },
     {
+      "appId": 4262460,
+      "name": "ROB RUN",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+      "genres": [
+        "액션",
+        "대규모 멀티플레이어",
+        "RPG",
+        "시뮬레이션",
+        "무료 플레이",
+        "앞서 해보기"
+      ],
+      "price": null,
+      "topSellerRank": 2,
+      "rank": 2
+    },
+    {
       "appId": 2767030,
       "name": "마블 라이벌즈",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/7478b178af13d5ca22214631366b08e867f7f9b0/header_alt_assets_11.jpg?t=1796112012",
@@ -37,22 +53,6 @@
         "RPG",
         "전략",
         "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 2,
-      "rank": 2
-    },
-    {
-      "appId": 4262460,
-      "name": "ROB RUN",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "RPG",
-        "시뮬레이션",
-        "무료 플레이",
-        "앞서 해보기"
       ],
       "price": null,
       "topSellerRank": 3,
@@ -71,6 +71,18 @@
       "rank": 4
     },
     {
+      "appId": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 5,
+      "rank": 5
+    },
+    {
       "appId": 5275590,
       "name": "Dirt Town",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -84,51 +96,25 @@
         "final": 2240000,
         "discountPercent": 20
       },
-      "topSellerRank": 5,
-      "rank": 5
-    },
-    {
-      "appId": 359550,
-      "name": "톰 클랜시의 레인보우식스 시즈",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796294343",
-      "genres": [
-        "액션",
-        "무료 플레이"
-      ],
-      "price": null,
       "topSellerRank": 6,
       "rank": 6
     },
     {
-      "appId": 1407200,
-      "name": "World of Tanks",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1407200/d5229c10d2982f9f43471eb6184a2f89da960169/header_alt_assets_29.jpg?t=1796387011",
+      "appId": 438100,
+      "name": "VRChat",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/438100/header.jpg?t=1795528802",
       "genres": [
-        "액션",
+        "어드벤처",
+        "캐주얼",
         "대규모 멀티플레이어",
         "시뮬레이션",
-        "무료 플레이"
+        "스포츠",
+        "무료 플레이",
+        "앞서 해보기"
       ],
       "price": null,
       "topSellerRank": 7,
       "rank": 7
-    },
-    {
-      "appId": 1752080,
-      "name": "HUNGER",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
-      "genres": [
-        "액션",
-        "RPG",
-        "앞서 해보기"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 3582000,
-        "discountPercent": 10
-      },
-      "topSellerRank": 8,
-      "rank": 8
     },
     {
       "appId": 1091500,
@@ -141,6 +127,21 @@
         "currency": "KRW",
         "final": 1980000,
         "discountPercent": 70
+      },
+      "topSellerRank": 8,
+      "rank": 8
+    },
+    {
+      "appId": 1151340,
+      "name": "Fallout 76",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "genres": [
+        "RPG"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 890000,
+        "discountPercent": 80
       },
       "topSellerRank": 9,
       "rank": 9
