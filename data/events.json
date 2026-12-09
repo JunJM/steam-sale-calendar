@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T13:16:56.737Z",
+  "generatedAt": "2026-12-09T14:55:52.540Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -8,6 +8,54 @@
     "rankingSource": "top-sellers"
   },
   "topGames": [
+    {
+      "appId": 4150720,
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+      "genres": [
+        "어드벤처",
+        "캐주얼",
+        "인디"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 560000,
+        "discountPercent": 0
+      },
+      "topSellerRank": 2,
+      "rank": 1
+    },
+    {
+      "appId": 3065800,
+      "name": "마라톤",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/59540a62f39b1cc4ec4fed371a1152507f168693/header_koreana.jpg?t=1796761588",
+      "genres": [
+        "액션"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 2240000,
+        "discountPercent": 50
+      },
+      "topSellerRank": 3,
+      "rank": 2
+    },
+    {
+      "appId": 2272360,
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796827217",
+      "genres": [
+        "액션",
+        "전략"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 6770000,
+        "discountPercent": 0
+      },
+      "topSellerRank": 4,
+      "rank": 3
+    },
     {
       "appId": 1361210,
       "name": "Warhammer 40,000: Darktide",
@@ -22,24 +70,39 @@
         "final": 1100000,
         "discountPercent": 75
       },
-      "topSellerRank": 1,
-      "rank": 1
+      "topSellerRank": 5,
+      "rank": 4
     },
     {
-      "appId": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796721798",
+      "appId": 730,
+      "name": "Counter-Strike 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
       "genres": [
         "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 6,
+      "rank": 5
+    },
+    {
+      "appId": 2186680,
+      "name": "Warhammer 40,000: Rogue Trader",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG",
         "전략"
       ],
       "price": {
         "currency": "KRW",
-        "final": 6770000,
-        "discountPercent": 0
+        "final": 1325000,
+        "discountPercent": 75
       },
-      "topSellerRank": 2,
-      "rank": 2
+      "topSellerRank": 7,
+      "rank": 6
     },
     {
       "appId": 4262460,
@@ -54,20 +117,8 @@
         "앞서 해보기"
       ],
       "price": null,
-      "topSellerRank": 4,
-      "rank": 3
-    },
-    {
-      "appId": 730,
-      "name": "Counter-Strike 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
-      "genres": [
-        "액션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 5,
-      "rank": 4
+      "topSellerRank": 8,
+      "rank": 7
     },
     {
       "appId": 2767030,
@@ -84,67 +135,22 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 6,
-      "rank": 5
-    },
-    {
-      "appId": 3734220,
-      "name": "Guns of Eschaton",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796735503",
-      "genres": [
-        "액션",
-        "RPG"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 3915000,
-        "discountPercent": 10
-      },
-      "topSellerRank": 7,
-      "rank": 6
-    },
-    {
-      "appId": 1091500,
-      "name": "Cyberpunk 2077",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ca6de5bbca893ccc5e8715b1068f6443d0918ea4/header_alt_assets_9_koreana.jpg?t=1794474878",
-      "genres": [
-        "RPG"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 1980000,
-        "discountPercent": 70
-      },
-      "topSellerRank": 8,
-      "rank": 7
-    },
-    {
-      "appId": 5275590,
-      "name": "Dirt Town",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "genres": [
-        "인디",
-        "시뮬레이션",
-        "앞서 해보기"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 2240000,
-        "discountPercent": 20
-      },
       "topSellerRank": 9,
       "rank": 8
     },
     {
-      "appId": 1172470,
-      "name": "Apex 레전드™",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+      "appId": 2958130,
+      "name": "쥬라기 월드 에볼루션 3",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/e2ee818c1321037457a44e4868e16c0841be7e5e/header_alt_assets_1.jpg?t=1796728966",
       "genres": [
-        "액션",
-        "어드벤처",
-        "무료 플레이"
+        "시뮬레이션",
+        "전략"
       ],
-      "price": null,
+      "price": {
+        "currency": "KRW",
+        "final": 3150000,
+        "discountPercent": 50
+      },
       "topSellerRank": 10,
       "rank": 9
     }
