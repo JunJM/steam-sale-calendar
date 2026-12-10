@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-09T14:55:52.540Z",
+  "generatedAt": "2026-12-10T16:54:12.736Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -8,6 +8,35 @@
     "rankingSource": "top-sellers"
   },
   "topGames": [
+    {
+      "appId": 230410,
+      "name": "Warframe",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796833340",
+      "genres": [
+        "액션",
+        "RPG",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 1,
+      "rank": 1
+    },
+    {
+      "appId": 2272360,
+      "name": "Warhammer 40,000: Dawn of War IV",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
+      "genres": [
+        "액션",
+        "전략"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 6770000,
+        "discountPercent": 0
+      },
+      "topSellerRank": 2,
+      "rank": 2
+    },
     {
       "appId": 4150720,
       "name": "PUKEY GODDESS SHOT TRICK",
@@ -22,56 +51,8 @@
         "final": 560000,
         "discountPercent": 0
       },
-      "topSellerRank": 2,
-      "rank": 1
-    },
-    {
-      "appId": 3065800,
-      "name": "마라톤",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/59540a62f39b1cc4ec4fed371a1152507f168693/header_koreana.jpg?t=1796761588",
-      "genres": [
-        "액션"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 2240000,
-        "discountPercent": 50
-      },
       "topSellerRank": 3,
-      "rank": 2
-    },
-    {
-      "appId": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796827217",
-      "genres": [
-        "액션",
-        "전략"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 6770000,
-        "discountPercent": 0
-      },
-      "topSellerRank": 4,
       "rank": 3
-    },
-    {
-      "appId": 1361210,
-      "name": "Warhammer 40,000: Darktide",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
-      "genres": [
-        "액션",
-        "어드벤처",
-        "RPG"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 1100000,
-        "discountPercent": 75
-      },
-      "topSellerRank": 5,
-      "rank": 4
     },
     {
       "appId": 730,
@@ -82,26 +63,39 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 6,
-      "rank": 5
+      "topSellerRank": 4,
+      "rank": 4
     },
     {
-      "appId": 2186680,
-      "name": "Warhammer 40,000: Rogue Trader",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
+      "appId": 4452700,
+      "name": "STAGE TOUR",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796885758",
       "genres": [
-        "액션",
-        "어드벤처",
-        "인디",
-        "RPG",
-        "전략"
+        "액션"
       ],
       "price": {
         "currency": "KRW",
-        "final": 1325000,
-        "discountPercent": 75
+        "final": 4050000,
+        "discountPercent": 10
       },
-      "topSellerRank": 7,
+      "topSellerRank": 5,
+      "rank": 5
+    },
+    {
+      "appId": 4126040,
+      "name": "애니모",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/d4ac150fe4cbcf62463650649b7732a85e7159bf/header_koreana.jpg?t=1796866956",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "대규모 멀티플레이어",
+        "RPG",
+        "시뮬레이션",
+        "전략",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 6,
       "rank": 6
     },
     {
@@ -117,7 +111,7 @@
         "앞서 해보기"
       ],
       "price": null,
-      "topSellerRank": 8,
+      "topSellerRank": 7,
       "rank": 7
     },
     {
@@ -139,17 +133,18 @@
       "rank": 8
     },
     {
-      "appId": 2958130,
-      "name": "쥬라기 월드 에볼루션 3",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2958130/e2ee818c1321037457a44e4868e16c0841be7e5e/header_alt_assets_1.jpg?t=1796728966",
+      "appId": 1361210,
+      "name": "Warhammer 40,000: Darktide",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
       "genres": [
-        "시뮬레이션",
-        "전략"
+        "액션",
+        "어드벤처",
+        "RPG"
       ],
       "price": {
         "currency": "KRW",
-        "final": 3150000,
-        "discountPercent": 50
+        "final": 1100000,
+        "discountPercent": 75
       },
       "topSellerRank": 10,
       "rank": 9
