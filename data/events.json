@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-10T16:54:12.736Z",
+  "generatedAt": "2026-12-11T18:15:00.671Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -11,7 +11,7 @@
     {
       "appId": 230410,
       "name": "Warframe",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796833340",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
       "genres": [
         "액션",
         "RPG",
@@ -20,6 +20,24 @@
       "price": null,
       "topSellerRank": 1,
       "rank": 1
+    },
+    {
+      "appId": 2767030,
+      "name": "마블 라이벌즈",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/f106388f368f46b5c6d70831968a5d7e79665efb/header_alt_assets_11.jpg?t=1796983207",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "캐주얼",
+        "대규모 멀티플레이어",
+        "레이싱",
+        "RPG",
+        "전략",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 2,
+      "rank": 2
     },
     {
       "appId": 2272360,
@@ -34,8 +52,65 @@
         "final": 6770000,
         "discountPercent": 0
       },
-      "topSellerRank": 2,
-      "rank": 2
+      "topSellerRank": 3,
+      "rank": 3
+    },
+    {
+      "appId": 2288340,
+      "name": "에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8: WINGS OF THEVE)",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
+      "genres": [
+        "액션"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 6286000,
+        "discountPercent": 30
+      },
+      "topSellerRank": 4,
+      "rank": 4
+    },
+    {
+      "appId": 730,
+      "name": "Counter-Strike 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 5,
+      "rank": 5
+    },
+    {
+      "appId": 381210,
+      "name": "Dead by Daylight",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
+      "genres": [
+        "액션"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 860000,
+        "discountPercent": 60
+      },
+      "topSellerRank": 6,
+      "rank": 6
+    },
+    {
+      "appId": 1888160,
+      "name": "아머드 코어 VI 루비콘의 화염",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+      "genres": [
+        "액션"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 3490000,
+        "discountPercent": 50
+      },
+      "topSellerRank": 7,
+      "rank": 7
     },
     {
       "appId": 4150720,
@@ -51,52 +126,24 @@
         "final": 560000,
         "discountPercent": 0
       },
-      "topSellerRank": 3,
-      "rank": 3
+      "topSellerRank": 8,
+      "rank": 8
     },
     {
-      "appId": 730,
-      "name": "Counter-Strike 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+      "appId": 3156770,
+      "name": "Witchfire",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
       "genres": [
         "액션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 4,
-      "rank": 4
-    },
-    {
-      "appId": 4452700,
-      "name": "STAGE TOUR",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4452700/7074777401ca32c928e7702567ee08c282ff7393/header.jpg?t=1796885758",
-      "genres": [
-        "액션"
+        "앞서 해보기"
       ],
       "price": {
         "currency": "KRW",
-        "final": 4050000,
-        "discountPercent": 10
+        "final": 2940000,
+        "discountPercent": 30
       },
-      "topSellerRank": 5,
-      "rank": 5
-    },
-    {
-      "appId": 4126040,
-      "name": "애니모",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/d4ac150fe4cbcf62463650649b7732a85e7159bf/header_koreana.jpg?t=1796866956",
-      "genres": [
-        "액션",
-        "어드벤처",
-        "대규모 멀티플레이어",
-        "RPG",
-        "시뮬레이션",
-        "전략",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 6,
-      "rank": 6
+      "topSellerRank": 9,
+      "rank": 9
     },
     {
       "appId": 4262460,
@@ -111,43 +158,8 @@
         "앞서 해보기"
       ],
       "price": null,
-      "topSellerRank": 7,
-      "rank": 7
-    },
-    {
-      "appId": 2767030,
-      "name": "마블 라이벌즈",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/7478b178af13d5ca22214631366b08e867f7f9b0/header_alt_assets_11.jpg?t=1796112012",
-      "genres": [
-        "액션",
-        "어드벤처",
-        "캐주얼",
-        "대규모 멀티플레이어",
-        "레이싱",
-        "RPG",
-        "전략",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 9,
-      "rank": 8
-    },
-    {
-      "appId": 1361210,
-      "name": "Warhammer 40,000: Darktide",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1361210/ac845891f8918f8e8aade533c5f26cd5d2e3cdf9/header_alt_assets_22.jpg?t=1796672718",
-      "genres": [
-        "액션",
-        "어드벤처",
-        "RPG"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 1100000,
-        "discountPercent": 75
-      },
       "topSellerRank": 10,
-      "rank": 9
+      "rank": 10
     }
   ],
   "topGamesLoadFailed": false,
