@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T16:56:40.364Z",
+  "generatedAt": "2026-12-13T16:01:59.448Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -8,6 +8,19 @@
     "rankingSource": "top-sellers"
   },
   "topGames": [
+    {
+      "appId": 230410,
+      "name": "Warframe",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "genres": [
+        "액션",
+        "RPG",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 2,
+      "rank": 1
+    },
     {
       "appId": 2767030,
       "name": "마블 라이벌즈",
@@ -23,21 +36,20 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 2,
-      "rank": 1
+      "topSellerRank": 3,
+      "rank": 2
     },
     {
-      "appId": 230410,
-      "name": "Warframe",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "appId": 730,
+      "name": "Counter-Strike 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
       "genres": [
         "액션",
-        "RPG",
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 3,
-      "rank": 2
+      "topSellerRank": 4,
+      "rank": 3
     },
     {
       "appId": 2272360,
@@ -52,18 +64,6 @@
         "final": 6770000,
         "discountPercent": 0
       },
-      "topSellerRank": 4,
-      "rank": 3
-    },
-    {
-      "appId": 730,
-      "name": "Counter-Strike 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
-      "genres": [
-        "액션",
-        "무료 플레이"
-      ],
-      "price": null,
       "topSellerRank": 5,
       "rank": 4
     },
@@ -84,36 +84,6 @@
       "rank": 5
     },
     {
-      "appId": 1888160,
-      "name": "아머드 코어 VI 루비콘의 화염",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-      "genres": [
-        "액션"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 3490000,
-        "discountPercent": 50
-      },
-      "topSellerRank": 7,
-      "rank": 6
-    },
-    {
-      "appId": 2288340,
-      "name": "에이스 컴뱃 8: 시브의 날개 (ACE COMBAT 8: WINGS OF THEVE)",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
-      "genres": [
-        "액션"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 6286000,
-        "discountPercent": 30
-      },
-      "topSellerRank": 8,
-      "rank": 7
-    },
-    {
       "appId": 5275590,
       "name": "Dirt Town",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
@@ -127,8 +97,8 @@
         "final": 2240000,
         "discountPercent": 20
       },
-      "topSellerRank": 9,
-      "rank": 8
+      "topSellerRank": 7,
+      "rank": 6
     },
     {
       "appId": 3156770,
@@ -142,6 +112,35 @@
         "currency": "KRW",
         "final": 2940000,
         "discountPercent": 30
+      },
+      "topSellerRank": 8,
+      "rank": 7
+    },
+    {
+      "appId": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796926598",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 9,
+      "rank": 8
+    },
+    {
+      "appId": 4150720,
+      "name": "PUKEY GODDESS SHOT TRICK",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
+      "genres": [
+        "어드벤처",
+        "캐주얼",
+        "인디"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 560000,
+        "discountPercent": 0
       },
       "topSellerRank": 10,
       "rank": 9
