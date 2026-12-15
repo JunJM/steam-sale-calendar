@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T17:29:59.564Z",
+  "generatedAt": "2026-12-15T21:43:51.467Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -9,17 +9,35 @@
   },
   "topGames": [
     {
-      "appId": 230410,
-      "name": "Warframe",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "appId": 5246700,
+      "name": "Defilade",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
       "genres": [
-        "액션",
-        "RPG",
-        "무료 플레이"
+        "전략",
+        "앞서 해보기"
       ],
-      "price": null,
-      "topSellerRank": 2,
+      "price": {
+        "currency": "KRW",
+        "final": 2139000,
+        "discountPercent": 0
+      },
+      "topSellerRank": 1,
       "rank": 1
+    },
+    {
+      "appId": 553850,
+      "name": "HELLDIVERS™ 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
+      "genres": [
+        "액션"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 4480000,
+        "discountPercent": 0
+      },
+      "topSellerRank": 3,
+      "rank": 2
     },
     {
       "appId": 730,
@@ -30,8 +48,21 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 3,
-      "rank": 2
+      "topSellerRank": 4,
+      "rank": 3
+    },
+    {
+      "appId": 230410,
+      "name": "Warframe",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "genres": [
+        "액션",
+        "RPG",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 5,
+      "rank": 4
     },
     {
       "appId": 2767030,
@@ -48,40 +79,20 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 4,
-      "rank": 3
-    },
-    {
-      "appId": 2272360,
-      "name": "Warhammer 40,000: Dawn of War IV",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2272360/f50a309da98ef75cbdae400a7d492e36314ce415/header.jpg?t=1796889810",
-      "genres": [
-        "액션",
-        "전략"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 6770000,
-        "discountPercent": 0
-      },
-      "topSellerRank": 5,
-      "rank": 4
-    },
-    {
-      "appId": 4262460,
-      "name": "ROB RUN",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "RPG",
-        "시뮬레이션",
-        "무료 플레이",
-        "앞서 해보기"
-      ],
-      "price": null,
       "topSellerRank": 6,
       "rank": 5
+    },
+    {
+      "appId": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_30.jpg?t=1797341176",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 8,
+      "rank": 6
     },
     {
       "appId": 5275590,
@@ -97,53 +108,8 @@
         "final": 2240000,
         "discountPercent": 20
       },
-      "topSellerRank": 7,
-      "rank": 6
-    },
-    {
-      "appId": 3156770,
-      "name": "Witchfire",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
-      "genres": [
-        "액션",
-        "앞서 해보기"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 2940000,
-        "discountPercent": 30
-      },
-      "topSellerRank": 8,
-      "rank": 7
-    },
-    {
-      "appId": 359550,
-      "name": "톰 클랜시의 레인보우식스 시즈",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/115300433a2281080a7227de8b09e1e120b33c40/header_alt_assets_29.jpg?t=1796926598",
-      "genres": [
-        "액션",
-        "무료 플레이"
-      ],
-      "price": null,
       "topSellerRank": 9,
-      "rank": 8
-    },
-    {
-      "appId": 4150720,
-      "name": "PUKEY GODDESS SHOT TRICK",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1796777147",
-      "genres": [
-        "어드벤처",
-        "캐주얼",
-        "인디"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 560000,
-        "discountPercent": 0
-      },
-      "topSellerRank": 10,
-      "rank": 9
+      "rank": 7
     }
   ],
   "topGamesLoadFailed": false,
