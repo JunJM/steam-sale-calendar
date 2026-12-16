@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T21:43:51.467Z",
+  "generatedAt": "2026-12-16T13:29:52.958Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -36,7 +36,7 @@
         "final": 4480000,
         "discountPercent": 0
       },
-      "topSellerRank": 3,
+      "topSellerRank": 4,
       "rank": 2
     },
     {
@@ -48,7 +48,7 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 4,
+      "topSellerRank": 5,
       "rank": 3
     },
     {
@@ -61,7 +61,7 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 5,
+      "topSellerRank": 6,
       "rank": 4
     },
     {
@@ -79,7 +79,7 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 6,
+      "topSellerRank": 7,
       "rank": 5
     },
     {
@@ -93,23 +93,6 @@
       "price": null,
       "topSellerRank": 8,
       "rank": 6
-    },
-    {
-      "appId": 5275590,
-      "name": "Dirt Town",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-      "genres": [
-        "인디",
-        "시뮬레이션",
-        "앞서 해보기"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 2240000,
-        "discountPercent": 20
-      },
-      "topSellerRank": 9,
-      "rank": 7
     }
   ],
   "topGamesLoadFailed": false,
