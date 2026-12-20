@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-19T07:57:40.998Z",
+  "generatedAt": "2026-12-20T08:14:43.807Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -55,36 +55,6 @@
       "rank": 3
     },
     {
-      "appId": 4262460,
-      "name": "ROB RUN",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "RPG",
-        "시뮬레이션",
-        "무료 플레이",
-        "앞서 해보기"
-      ],
-      "price": null,
-      "topSellerRank": 5,
-      "rank": 4
-    },
-    {
-      "appId": 236390,
-      "name": "War Thunder",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "시뮬레이션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 6,
-      "rank": 5
-    },
-    {
       "appId": 230410,
       "name": "Warframe",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
@@ -94,8 +64,23 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 7,
-      "rank": 6
+      "topSellerRank": 5,
+      "rank": 4
+    },
+    {
+      "appId": 4435490,
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/1b43b29d30d31ec134f876d30ed1a13706875a25/header_koreana.jpg?t=1797360964",
+      "genres": [
+        "액션"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 5600000,
+        "discountPercent": 30
+      },
+      "topSellerRank": 6,
+      "rank": 5
     },
     {
       "appId": 2406770,
@@ -114,20 +99,38 @@
         "final": 2812000,
         "discountPercent": 25
       },
+      "topSellerRank": 8,
+      "rank": 6
+    },
+    {
+      "appId": 4262460,
+      "name": "ROB RUN",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+      "genres": [
+        "액션",
+        "대규모 멀티플레이어",
+        "RPG",
+        "시뮬레이션",
+        "무료 플레이",
+        "앞서 해보기"
+      ],
+      "price": null,
       "topSellerRank": 9,
       "rank": 7
     },
     {
-      "appId": 4435490,
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/1b43b29d30d31ec134f876d30ed1a13706875a25/header_koreana.jpg?t=1797360964",
+      "appId": 1086940,
+      "name": "Baldur's Gate 3",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
       "genres": [
-        "액션"
+        "어드벤처",
+        "RPG",
+        "전략"
       ],
       "price": {
         "currency": "KRW",
-        "final": 5600000,
-        "discountPercent": 30
+        "final": 4290000,
+        "discountPercent": 35
       },
       "topSellerRank": 10,
       "rank": 8
