@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T08:58:13.929Z",
+  "generatedAt": "2026-12-23T08:50:02.147Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -21,17 +21,15 @@
       "rank": 1
     },
     {
-      "appId": 3513350,
-      "name": "Wuthering Waves",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3513350/bf285848cd0f19699e0207ca293fe25516069286/header_koreana.jpg?t=1797895525",
+      "appId": 359550,
+      "name": "톰 클랜시의 레인보우식스 시즈",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/f9fa77ab29e5e5b1f034ef5ab74858cdfba05e00/header_alt_assets_30.jpg?t=1797341176",
       "genres": [
         "액션",
-        "어드벤처",
-        "RPG",
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 3,
+      "topSellerRank": 4,
       "rank": 2
     },
     {
@@ -49,8 +47,21 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 4,
+      "topSellerRank": 5,
       "rank": 3
+    },
+    {
+      "appId": 1172470,
+      "name": "Apex 레전드™",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/4219c147f1e094297c726d537518babba7f3ae2d/header.jpg?t=1794958367",
+      "genres": [
+        "액션",
+        "어드벤처",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 6,
+      "rank": 4
     },
     {
       "appId": 230410,
@@ -62,23 +73,37 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 5,
-      "rank": 4
+      "topSellerRank": 7,
+      "rank": 5
     },
     {
-      "appId": 4435490,
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/1b43b29d30d31ec134f876d30ed1a13706875a25/header_koreana.jpg?t=1797360964",
+      "appId": 553850,
+      "name": "HELLDIVERS™ 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/06c61657489da53924a64d0722afe6c7746b27b6/header_koreana.jpg?t=1796723888",
       "genres": [
         "액션"
       ],
       "price": {
         "currency": "KRW",
-        "final": 5600000,
-        "discountPercent": 30
+        "final": 3360000,
+        "discountPercent": 25
       },
-      "topSellerRank": 6,
-      "rank": 5
+      "topSellerRank": 8,
+      "rank": 6
+    },
+    {
+      "appId": 236390,
+      "name": "War Thunder",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1797412150",
+      "genres": [
+        "액션",
+        "대규모 멀티플레이어",
+        "시뮬레이션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 9,
+      "rank": 7
     },
     {
       "appId": 1245620,
@@ -93,38 +118,6 @@
         "final": 4212000,
         "discountPercent": 35
       },
-      "topSellerRank": 7,
-      "rank": 6
-    },
-    {
-      "appId": 5246700,
-      "name": "Defilade",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5246700/318c61bb0156ded3e25429d95f92d09a50b56f8c/header.jpg?t=1797346593",
-      "genres": [
-        "전략",
-        "앞서 해보기"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 2139000,
-        "discountPercent": 0
-      },
-      "topSellerRank": 8,
-      "rank": 7
-    },
-    {
-      "appId": 4262460,
-      "name": "ROB RUN",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "RPG",
-        "시뮬레이션",
-        "무료 플레이",
-        "앞서 해보기"
-      ],
-      "price": null,
       "topSellerRank": 10,
       "rank": 8
     }
