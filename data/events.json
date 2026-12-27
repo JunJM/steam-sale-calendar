@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-26T08:42:16.930Z",
+  "generatedAt": "2026-12-27T08:52:59.138Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -8,6 +8,18 @@
     "rankingSource": "top-sellers"
   },
   "topGames": [
+    {
+      "appId": 730,
+      "name": "Counter-Strike 2",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
+      "genres": [
+        "액션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 2,
+      "rank": 1
+    },
     {
       "appId": 2767030,
       "name": "마블 라이벌즈",
@@ -20,18 +32,6 @@
         "레이싱",
         "RPG",
         "전략",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 2,
-      "rank": 1
-    },
-    {
-      "appId": 730,
-      "name": "Counter-Strike 2",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
-      "genres": [
-        "액션",
         "무료 플레이"
       ],
       "price": null,
@@ -51,17 +51,19 @@
       "rank": 3
     },
     {
-      "appId": 1245620,
-      "name": "ELDEN RING",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "appId": 3932890,
+      "name": "Escape from Tarkov",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798297250",
       "genres": [
         "액션",
-        "RPG"
+        "대규모 멀티플레이어",
+        "RPG",
+        "시뮬레이션"
       ],
       "price": {
         "currency": "KRW",
-        "final": 4212000,
-        "discountPercent": 35
+        "final": 5212000,
+        "discountPercent": 25
       },
       "topSellerRank": 5,
       "rank": 4
@@ -82,19 +84,47 @@
       "rank": 5
     },
     {
-      "appId": 1091500,
-      "name": "Cyberpunk 2077",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/26b96fa9c8af43189cbecbbc329ade29d9c9cf3e/header_koreana.jpg?t=1794474878",
+      "appId": 236390,
+      "name": "War Thunder",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798181521",
       "genres": [
+        "액션",
+        "대규모 멀티플레이어",
+        "시뮬레이션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 7,
+      "rank": 6
+    },
+    {
+      "appId": 1245620,
+      "name": "ELDEN RING",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "genres": [
+        "액션",
         "RPG"
       ],
       "price": {
         "currency": "KRW",
-        "final": 1980000,
-        "discountPercent": 70
+        "final": 4212000,
+        "discountPercent": 35
       },
-      "topSellerRank": 7,
-      "rank": 6
+      "topSellerRank": 8,
+      "rank": 7
+    },
+    {
+      "appId": 230410,
+      "name": "Warframe",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
+      "genres": [
+        "액션",
+        "RPG",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 9,
+      "rank": 8
     },
     {
       "appId": 2406770,
@@ -112,37 +142,6 @@
         "currency": "KRW",
         "final": 2812000,
         "discountPercent": 25
-      },
-      "topSellerRank": 8,
-      "rank": 7
-    },
-    {
-      "appId": 236390,
-      "name": "War Thunder",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798181521",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "시뮬레이션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 9,
-      "rank": 8
-    },
-    {
-      "appId": 1086940,
-      "name": "Baldur's Gate 3",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-      "genres": [
-        "어드벤처",
-        "RPG",
-        "전략"
-      ],
-      "price": {
-        "currency": "KRW",
-        "final": 4290000,
-        "discountPercent": 35
       },
       "topSellerRank": 10,
       "rank": 9
