@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T09:23:20.632Z",
+  "generatedAt": "2026-12-31T09:29:23.819Z",
   "source": {
     "upcomingEvents": "https://partner.steamgames.com/doc/marketing/upcoming_events",
     "topSellers": "https://store.steampowered.com/charts/topselling/?l=english",
@@ -39,22 +39,6 @@
       "rank": 2
     },
     {
-      "appId": 4262460,
-      "name": "ROB RUN",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "RPG",
-        "시뮬레이션",
-        "무료 플레이",
-        "앞서 해보기"
-      ],
-      "price": null,
-      "topSellerRank": 4,
-      "rank": 3
-    },
-    {
       "appId": 230410,
       "name": "Warframe",
       "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/5d14c0d5b8f09af3b7ee5f84aea51c1e0a357076/header.jpg?t=1796961151",
@@ -64,8 +48,8 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 5,
-      "rank": 4
+      "topSellerRank": 4,
+      "rank": 3
     },
     {
       "appId": 359550,
@@ -76,22 +60,8 @@
         "무료 플레이"
       ],
       "price": null,
-      "topSellerRank": 6,
-      "rank": 5
-    },
-    {
-      "appId": 236390,
-      "name": "War Thunder",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798531291",
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "시뮬레이션",
-        "무료 플레이"
-      ],
-      "price": null,
-      "topSellerRank": 7,
-      "rank": 6
+      "topSellerRank": 5,
+      "rank": 4
     },
     {
       "appId": 3932890,
@@ -108,23 +78,38 @@
         "final": 5212000,
         "discountPercent": 25
       },
-      "topSellerRank": 8,
-      "rank": 7
+      "topSellerRank": 6,
+      "rank": 5
     },
     {
-      "appId": 4435490,
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/1b43b29d30d31ec134f876d30ed1a13706875a25/header_koreana.jpg?t=1797360964",
+      "appId": 4262460,
+      "name": "ROB RUN",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
       "genres": [
-        "액션"
+        "액션",
+        "대규모 멀티플레이어",
+        "RPG",
+        "시뮬레이션",
+        "무료 플레이",
+        "앞서 해보기"
       ],
-      "price": {
-        "currency": "KRW",
-        "final": 5600000,
-        "discountPercent": 30
-      },
-      "topSellerRank": 9,
-      "rank": 8
+      "price": null,
+      "topSellerRank": 7,
+      "rank": 6
+    },
+    {
+      "appId": 236390,
+      "name": "War Thunder",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/236390/92ca5ee1aeb1752e3efbf0e88db6c4c6aa02bcae/header.jpg?t=1798531291",
+      "genres": [
+        "액션",
+        "대규모 멀티플레이어",
+        "시뮬레이션",
+        "무료 플레이"
+      ],
+      "price": null,
+      "topSellerRank": 8,
+      "rank": 7
     },
     {
       "appId": 1245620,
@@ -138,6 +123,21 @@
         "currency": "KRW",
         "final": 4212000,
         "discountPercent": 35
+      },
+      "topSellerRank": 9,
+      "rank": 8
+    },
+    {
+      "appId": 4435490,
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/1b43b29d30d31ec134f876d30ed1a13706875a25/header_koreana.jpg?t=1797360964",
+      "genres": [
+        "액션"
+      ],
+      "price": {
+        "currency": "KRW",
+        "final": 5600000,
+        "discountPercent": 30
       },
       "topSellerRank": 10,
       "rank": 9
